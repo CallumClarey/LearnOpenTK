@@ -1,9 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>LearnOpenTK</RootNamespace>
-    <AssemblyName>LearnOpenTK</AssemblyName>
+    <RootNamespace>GKOpenRender</RootNamespace>
+    <AssemblyName>GKOpenRender</AssemblyName>
     <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <ItemGroup>
@@ -13,9 +14,6 @@
 
   <ItemGroup>
     <PackageReference Include="OpenTK" Version="4.8.2" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <ProjectReference Include="..\..\Common\Common.csproj" />
+    <PackageReference Include="StbImageSharp" Version="2.30.15" />
   </ItemGroup>
 </Project>
